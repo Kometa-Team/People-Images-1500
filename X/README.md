@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - X (23 Images)
+# Kometa People Images - Original 1000x1500 - X (24 Images)
 
 * [X Mayo](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/X/Images/X%20Mayo.jpg)
 * [Xander Berkeley](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/X/Images/Xander%20Berkeley.jpg)
@@ -10,6 +10,7 @@
 * [Xi Jinping](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/X/Images/Xi%20Jinping.jpg)
 * [Xiao Shenyang](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/X/Images/Xiao%20Shenyang.jpg)
 * [Xiao Shunyao](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/X/Images/Xiao%20Shunyao.jpg)
+* [Xiao Tianren](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/X/Images/Xiao%20Tianren.jpg)
 * [Xiao Zhan](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/X/Images/Xiao%20Zhan.jpg)
 * [Xie Miao](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/X/Images/Xie%20Miao.jpg)
 * [Ximena Rubio](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/X/Images/Ximena%20Rubio.jpg)

@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - V (179 Images)
+# Kometa People Images - Original 1000x1500 - V (181 Images)
 
 * [V.J. Foster](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/V/Images/V.J.%20Foster.jpg)
 * [Vadivelu](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/V/Images/Vadivelu.jpg)
@@ -10,6 +10,7 @@
 * [Valentina Bellè](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/V/Images/Valentina%20Bell%C3%A8.jpg)
 * [Valentina Cervi](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/V/Images/Valentina%20Cervi.jpg)
 * [Valentina Cortese](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/V/Images/Valentina%20Cortese.jpg)
+* [Valentino Picone](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/V/Images/Valentino%20Picone.jpg)
 * [Valeria Bruni Tedeschi](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/V/Images/Valeria%20Bruni%20Tedeschi.jpg)
 * [Valeria Golino](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/V/Images/Valeria%20Golino.jpg)
 * [Valeria Nemchenko](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/V/Images/Valeria%20Nemchenko.jpg)
@@ -137,6 +138,7 @@
 * [Vincenzo Cerami](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/V/Images/Vincenzo%20Cerami.jpg)
 * [Vineet Kumar Singh](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/V/Images/Vineet%20Kumar%20Singh.jpg)
 * [Vineeth Vasudevan](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/V/Images/Vineeth%20Vasudevan.jpg)
+* [Vinessa Shaw](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/V/Images/Vinessa%20Shaw.jpg)
 * [Vinette Robinson](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/V/Images/Vinette%20Robinson.jpg)
 * [Ving Rhames](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/V/Images/Ving%20Rhames.jpg)
 * [Vinnie Bennett](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/V/Images/Vinnie%20Bennett.jpg)
