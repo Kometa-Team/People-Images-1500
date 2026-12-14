@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 (15708 Images)
+# Kometa People Images - Original 1000x1500 (15709 Images)
 
 <details><summary><a href="'">' (1 Images)</a></summary>
 
@@ -4806,7 +4806,7 @@
 * [Futoshi Nishiya](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/F/Images/Futoshi%20Nishiya.jpg)
 * [Fábio Assunção](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/F/Images/F%C3%A1bio%20Assun%C3%A7%C3%A3o.jpg)
 </details>
-<details><summary><a href="G">G (501 Images)</a></summary>
+<details><summary><a href="G">G (502 Images)</a></summary>
 
 * [G-Eazy](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/G/Images/G-Eazy.jpg)
 * [G. D. Spradlin](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/G/Images/G.%20D.%20Spradlin.jpg)
@@ -5181,6 +5181,7 @@
 * [Goro Inagaki](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/G/Images/Goro%20Inagaki.jpg)
 * [Goro Miyazaki](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/G/Images/Goro%20Miyazaki.jpg)
 * [Gottfried John](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/G/Images/Gottfried%20John.jpg)
+* [Gottfried Kolditz](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/G/Images/Gottfried%20Kolditz.jpg)
 * [Govinda](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/G/Images/Govinda.jpg)
 * [Govindan Kutty](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/G/Images/Govindan%20Kutty.jpg)
 * [Grace Dove](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/G/Images/Grace%20Dove.jpg)
