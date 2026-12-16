@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - W (277 Images)
+# Kometa People Images - Original 1000x1500 - W (278 Images)
 
 * [W. Bruce Cameron](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/W/Images/W.%20Bruce%20Cameron.jpg)
 * [W. Earl Brown](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/W/Images/W.%20Earl%20Brown.jpg)
@@ -266,6 +266,7 @@
 * [Wu Chia-Hsiang](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/W/Images/Wu%20Chia-Hsiang.jpg)
 * [Wu Jing](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/W/Images/Wu%20Jing.jpg)
 * [Wu Jinyan](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/W/Images/Wu%20Jinyan.jpg)
+* [Wu Ma](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/W/Images/Wu%20Ma.jpg)
 * [Wu Xiubo](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/W/Images/Wu%20Xiubo.jpg)
 * [Wu Xuanyi](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/W/Images/Wu%20Xuanyi.jpg)
 * [Wu Yue](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/W/Images/Wu%20Yue.jpg)
