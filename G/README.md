@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - G (502 Images)
+# Kometa People Images - Original 1000x1500 - G (503 Images)
 
 * [G-Eazy](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/G/Images/G-Eazy.jpg)
 * [G. D. Spradlin](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/G/Images/G.%20D.%20Spradlin.jpg)
@@ -302,6 +302,7 @@
 * [Giorgio Cantarini](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/G/Images/Giorgio%20Cantarini.jpg)
 * [Giorgio Colangeli](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/G/Images/Giorgio%20Colangeli.jpg)
 * [Giorgio Diritti](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/G/Images/Giorgio%20Diritti.jpg)
+* [Giovanna Cremonezi](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/G/Images/Giovanna%20Cremonezi.jpg)
 * [Giovanna Ralli](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/G/Images/Giovanna%20Ralli.jpg)
 * [Giovanni Fusco](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/G/Images/Giovanni%20Fusco.jpg)
 * [Giovanni Lombardo Radice](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/G/Images/Giovanni%20Lombardo%20Radice.jpg)

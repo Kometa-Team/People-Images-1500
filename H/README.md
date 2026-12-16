@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - H (447 Images)
+# Kometa People Images - Original 1000x1500 - H (448 Images)
 
 * [H. C. Potter](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/H.%20C.%20Potter.jpg)
 * [H. G. Wells](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/H.%20G.%20Wells.jpg)
@@ -354,6 +354,7 @@
 * [Holland Roden](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Holland%20Roden.jpg)
 * [Holland Taylor](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Holland%20Taylor.jpg)
 * [Holliday Grainger](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Holliday%20Grainger.jpg)
+* [Hollie Avery](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Hollie%20Avery.jpg)
 * [Hollis Frampton](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Hollis%20Frampton.jpg)
 * [Holly Hunter](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Holly%20Hunter.jpg)
 * [Holly Marie Combs](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Holly%20Marie%20Combs.jpg)

@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - A (1311 Images)
+# Kometa People Images - Original 1000x1500 - A (1312 Images)
 
 * [A Martinez](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/A/Images/A%20Martinez.jpg)
 * [A. Edward Sutherland](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/A/Images/A.%20Edward%20Sutherland.jpg)
@@ -301,6 +301,7 @@
 * [Alan Cumming](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/A/Images/Alan%20Cumming.jpg)
 * [Alan Dale](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/A/Images/Alan%20Dale.jpg)
 * [Alan Davies](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/A/Images/Alan%20Davies.jpg)
+* [Alan Hale](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/A/Images/Alan%20Hale.jpg)
 * [Alan Heckner](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/A/Images/Alan%20Heckner.jpg)
 * [Alan Howard](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/A/Images/Alan%20Howard.jpg)
 * [Alan J. Pakula](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/A/Images/Alan%20J.%20Pakula.jpg)
