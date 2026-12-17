@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - H (448 Images)
+# Kometa People Images - Original 1000x1500 - H (450 Images)
 
 * [H. C. Potter](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/H.%20C.%20Potter.jpg)
 * [H. G. Wells](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/H.%20G.%20Wells.jpg)
@@ -220,6 +220,7 @@
 * [Helen Mirren](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Helen%20Mirren.jpg)
 * [Helen Sadler](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Helen%20Sadler.jpg)
 * [Helena Bonham Carter](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Helena%20Bonham%20Carter.jpg)
+* [Helena Law Lan](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Helena%20Law%20Lan.jpg)
 * [Helena Mattsson](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Helena%20Mattsson.jpg)
 * [Helin Elveren](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Helin%20Elveren.jpg)
 * [Helle Fagralid](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Helle%20Fagralid.jpg)
@@ -233,6 +234,7 @@
 * [Henri-Georges Clouzot](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Henri-Georges%20Clouzot.jpg)
 * [Henrik Kalmet](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Henrik%20Kalmet.jpg)
 * [Henry Bergman](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Henry%20Bergman.jpg)
+* [Henry Brandon](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Henry%20Brandon.jpg)
 * [Henry Cavill](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Henry%20Cavill.jpg)
 * [Henry Czerny](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Henry%20Czerny.jpg)
 * [Henry Fonda](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Henry%20Fonda.jpg)

@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - T (776 Images)
+# Kometa People Images - Original 1000x1500 - T (777 Images)
 
 * [T Bone Burnett](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/T/Images/T%20Bone%20Burnett.jpg)
 * [T'Nia Miller](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/T/Images/T%27Nia%20Miller.jpg)
@@ -344,6 +344,7 @@
 * [Tim Allen](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/T/Images/Tim%20Allen.jpg)
 * [Tim Bagley](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/T/Images/Tim%20Bagley.jpg)
 * [Tim Baltz](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/T/Images/Tim%20Baltz.jpg)
+* [Tim Barker](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/T/Images/Tim%20Barker.jpg)
 * [Tim Bevan](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/T/Images/Tim%20Bevan.jpg)
 * [Tim Blake Nelson](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/T/Images/Tim%20Blake%20Nelson.jpg)
 * [Tim Booth](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/T/Images/Tim%20Booth.jpg)

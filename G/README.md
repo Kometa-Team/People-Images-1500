@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - G (503 Images)
+# Kometa People Images - Original 1000x1500 - G (504 Images)
 
 * [G-Eazy](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/G/Images/G-Eazy.jpg)
 * [G. D. Spradlin](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/G/Images/G.%20D.%20Spradlin.jpg)
@@ -147,6 +147,7 @@
 * [Geoffrey Whitehead](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/G/Images/Geoffrey%20Whitehead.jpg)
 * [Geoffrey Zakarian](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/G/Images/Geoffrey%20Zakarian.jpg)
 * [Georg H. Schnell](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/G/Images/Georg%20H.%20Schnell.jpg)
+* [George 'Gabby' Hayes](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/G/Images/George%20%27Gabby%27%20Hayes.jpg)
 * [George A. Romero](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/G/Images/George%20A.%20Romero.jpg)
 * [George Abbott](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/G/Images/George%20Abbott.jpg)
 * [George Axelrod](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/G/Images/George%20Axelrod.jpg)

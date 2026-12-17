@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - L (724 Images)
+# Kometa People Images - Original 1000x1500 - L (725 Images)
 
 * [L. Q. Jones](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/L/Images/L.%20Q.%20Jones.jpg)
 * [L. Scott Caldwell](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/L/Images/L.%20Scott%20Caldwell.jpg)
@@ -224,6 +224,7 @@
 * [Lee Roy Reams](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/L/Images/Lee%20Roy%20Reams.jpg)
 * [Lee Sang-hee](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/L/Images/Lee%20Sang-hee.jpg)
 * [Lee Sang-yi](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/L/Images/Lee%20Sang-yi.jpg)
+* [Lee Seung-gi](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/L/Images/Lee%20Seung-gi.jpg)
 * [Lee Seung-joon](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/L/Images/Lee%20Seung-joon.jpg)
 * [Lee Seung-jun](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/L/Images/Lee%20Seung-jun.jpg)
 * [Lee Si-eon](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/L/Images/Lee%20Si-eon.jpg)
