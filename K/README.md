@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - K (814 Images)
+# Kometa People Images - Original 1000x1500 - K (815 Images)
 
 * [K Raghavendra Rao](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/K/Images/K%20Raghavendra%20Rao.jpg)
 * [K. S. Ravikumar](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/K/Images/K.%20S.%20Ravikumar.jpg)
@@ -708,6 +708,7 @@
 * [Kouta Nomura](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/K/Images/Kouta%20Nomura.jpg)
 * [Koyama Rikiya](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/K/Images/Koyama%20Rikiya.jpg)
 * [Koyasu Takehito](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/K/Images/Koyasu%20Takehito.jpg)
+* [Koyoharu Gotouge](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/K/Images/Koyoharu%20Gotouge.jpg)
 * [Koyu Rankin](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/K/Images/Koyu%20Rankin.jpg)
 * [Koyuki](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/K/Images/Koyuki.jpg)
 * [Kozue Tanaka](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/K/Images/Kozue%20Tanaka.jpg)
