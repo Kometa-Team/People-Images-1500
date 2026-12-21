@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - C (963 Images)
+# Kometa People Images - Original 1000x1500 - C (965 Images)
 
 * [C. Robert Cargill](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/C.%20Robert%20Cargill.jpg)
 * [C. S. Forester](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/C.%20S.%20Forester.jpg)
@@ -82,6 +82,7 @@
 * [Carl Lundstedt](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/Carl%20Lundstedt.jpg)
 * [Carl Reiner](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/Carl%20Reiner.jpg)
 * [Carl Sagan](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/Carl%20Sagan.jpg)
+* [Carl Switzer](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/Carl%20Switzer.jpg)
 * [Carl Theodor Dreyer](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/Carl%20Theodor%20Dreyer.jpg)
 * [Carl Weathers](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/Carl%20Weathers.jpg)
 * [Carla Benedetti](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/Carla%20Benedetti.jpg)
@@ -717,6 +718,7 @@
 * [Claire Parker](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/Claire%20Parker.jpg)
 * [Claire Skinner](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/Claire%20Skinner.jpg)
 * [Clancy Brown](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/Clancy%20Brown.jpg)
+* [Clara Blandick](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/Clara%20Blandick.jpg)
 * [Clara Kushnir](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/Clara%20Kushnir.jpg)
 * [Clara Lee](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/Clara%20Lee.jpg)
 * [Clara Rosager](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/Clara%20Rosager.jpg)

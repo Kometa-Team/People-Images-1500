@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - H (450 Images)
+# Kometa People Images - Original 1000x1500 - H (452 Images)
 
 * [H. C. Potter](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/H.%20C.%20Potter.jpg)
 * [H. G. Wells](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/H.%20G.%20Wells.jpg)
@@ -59,6 +59,7 @@
 * [Hanazawa Kana](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Hanazawa%20Kana.jpg)
 * [Hande Erçel](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Hande%20Er%C3%A7el.jpg)
 * [Hank Azaria](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Hank%20Azaria.jpg)
+* [Hank Bell](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Hank%20Bell.jpg)
 * [Hank Worden](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Hank%20Worden.jpg)
 * [Hanna Hall](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Hanna%20Hall.jpg)
 * [Hannah Berner](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Hannah%20Berner.jpg)
@@ -287,6 +288,7 @@
 * [Hideo Oguni](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Hideo%20Oguni.jpg)
 * [Hideshi Hino](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Hideshi%20Hino.jpg)
 * [Hidetoshi Nishijima](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Hidetoshi%20Nishijima.jpg)
+* [Hika Tsukishiro](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Hika%20Tsukishiro.jpg)
 * [Hikari Kabashima](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Hikari%20Kabashima.jpg)
 * [Hikari Mitsushima](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Hikari%20Mitsushima.jpg)
 * [Hikaru Kondô](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/H/Images/Hikaru%20Kond%C3%B4.jpg)

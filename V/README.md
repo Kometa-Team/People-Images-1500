@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - V (181 Images)
+# Kometa People Images - Original 1000x1500 - V (182 Images)
 
 * [V.J. Foster](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/V/Images/V.J.%20Foster.jpg)
 * [Vadivelu](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/V/Images/Vadivelu.jpg)
@@ -100,6 +100,7 @@
 * [Vikram Bhatt](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/V/Images/Vikram%20Bhatt.jpg)
 * [Vikram](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/V/Images/Vikram.jpg)
 * [Vikrant Massey](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/V/Images/Vikrant%20Massey.jpg)
+* [Viktor Akhromeyev](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/V/Images/Viktor%20Akhromeyev.jpg)
 * [Viktor Chuprov](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/V/Images/Viktor%20Chuprov.jpg)
 * [Vin Diesel](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/V/Images/Vin%20Diesel.jpg)
 * [Vin Zhang](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/V/Images/Vin%20Zhang.jpg)

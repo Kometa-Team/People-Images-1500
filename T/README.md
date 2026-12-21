@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - T (777 Images)
+# Kometa People Images - Original 1000x1500 - T (778 Images)
 
 * [T Bone Burnett](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/T/Images/T%20Bone%20Burnett.jpg)
 * [T'Nia Miller](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/T/Images/T%27Nia%20Miller.jpg)
@@ -701,6 +701,7 @@
 * [Travis Pastrana](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/T/Images/Travis%20Pastrana.jpg)
 * [Travis Quentin](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/T/Images/Travis%20Quentin.jpg)
 * [Travis Taylor](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/T/Images/Travis%20Taylor.jpg)
+* [Travis Tedford](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/T/Images/Travis%20Tedford.jpg)
 * [Travis Van Winkle](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/T/Images/Travis%20Van%20Winkle.jpg)
 * [Travis Willingham](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/T/Images/Travis%20Willingham.jpg)
 * [Treat Williams](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/T/Images/Treat%20Williams.jpg)

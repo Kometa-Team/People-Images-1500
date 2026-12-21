@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - R (954 Images)
+# Kometa People Images - Original 1000x1500 - R (955 Images)
 
 * [R. Lee Ermey](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/R/Images/R.%20Lee%20Ermey.jpg)
 * [R. Madhavan](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/R/Images/R.%20Madhavan.jpg)
@@ -517,6 +517,7 @@
 * [Robert Aldrich](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/R/Images/Robert%20Aldrich.jpg)
 * [Robert Altman](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/R/Images/Robert%20Altman.jpg)
 * [Robert Aramayo](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/R/Images/Robert%20Aramayo.jpg)
+* [Robert Barrat](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/R/Images/Robert%20Barrat.jpg)
 * [Robert Bathurst](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/R/Images/Robert%20Bathurst.jpg)
 * [Robert Ben Garant](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/R/Images/Robert%20Ben%20Garant.jpg)
 * [Robert Benmussa](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/R/Images/Robert%20Benmussa.jpg)

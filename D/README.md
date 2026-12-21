@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - D (918 Images)
+# Kometa People Images - Original 1000x1500 - D (920 Images)
 
 * [D'Arcy Carden](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/D%27Arcy%20Carden.jpg)
 * [D'Mile](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/D%27Mile.jpg)
@@ -583,6 +583,7 @@
 * [Deng Lun](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/Deng%20Lun.jpg)
 * [Deng Yuting](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/Deng%20Yuting.jpg)
 * [Denholm Elliott](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/Denholm%20Elliott.jpg)
+* [Denice Zamboanga](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/Denice%20Zamboanga.jpg)
 * [Denis Khoroshko](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/Denis%20Khoroshko.jpg)
 * [Denis Lawson](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/Denis%20Lawson.jpg)
 * [Denis Leary](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/Denis%20Leary.jpg)
@@ -875,6 +876,7 @@
 * [Drew Ray Tanner](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/Drew%20Ray%20Tanner.jpg)
 * [Drew Starkey](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/Drew%20Starkey.jpg)
 * [Drew Tanner](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/Drew%20Tanner.jpg)
+* [Drex Zamboanga](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/Drex%20Zamboanga.jpg)
 * [Dua Lipa](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/Dua%20Lipa.jpg)
 * [Duane Henry](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/Duane%20Henry.jpg)
 * [Dub Taylor](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/Dub%20Taylor.jpg)
