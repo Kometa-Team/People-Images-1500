@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - I (198 Images)
+# Kometa People Images - Original 1000x1500 - I (199 Images)
 
 * [I. A. L. Diamond](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/I/Images/I.%20A.%20L.%20Diamond.jpg)
 * [IRENE](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/I/Images/IRENE.jpg)
@@ -86,6 +86,7 @@
 * [Imelda Staunton](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/I/Images/Imelda%20Staunton.jpg)
 * [Imogen Millais Scott](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/I/Images/Imogen%20Millais%20Scott.jpg)
 * [Imogen Poots](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/I/Images/Imogen%20Poots.jpg)
+* [Imre Soós](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/I/Images/Imre%20So%C3%B3s.jpg)
 * [Inbar Lavi](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/I/Images/Inbar%20Lavi.jpg)
 * [Inde Navarrette](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/I/Images/Inde%20Navarrette.jpg)
 * [Indie DesRoches](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/I/Images/Indie%20DesRoches.jpg)

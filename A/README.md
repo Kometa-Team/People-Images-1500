@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - A (1318 Images)
+# Kometa People Images - Original 1000x1500 - A (1319 Images)
 
 * [A Martinez](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/A/Images/A%20Martinez.jpg)
 * [A. Edward Sutherland](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/A/Images/A.%20Edward%20Sutherland.jpg)
@@ -1172,6 +1172,7 @@
 * [Arun Bali](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/A/Images/Arun%20Bali.jpg)
 * [Arunoday Singh](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/A/Images/Arunoday%20Singh.jpg)
 * [Arya](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/A/Images/Arya.jpg)
+* [Aryan Varma](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/A/Images/Aryan%20Varma.jpg)
 * [Asa Butterfield](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/A/Images/Asa%20Butterfield.jpg)
 * [Asaki Yuikawa](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/A/Images/Asaki%20Yuikawa.jpg)
 * [Asami Kanno](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/A/Images/Asami%20Kanno.jpg)

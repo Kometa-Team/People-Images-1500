@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - R (956 Images)
+# Kometa People Images - Original 1000x1500 - R (957 Images)
 
 * [R. Lee Ermey](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/R/Images/R.%20Lee%20Ermey.jpg)
 * [R. Madhavan](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/R/Images/R.%20Madhavan.jpg)
@@ -667,6 +667,7 @@
 * [Rodney Cook](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/R/Images/Rodney%20Cook.jpg)
 * [Rodney Dangerfield](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/R/Images/Rodney%20Dangerfield.jpg)
 * [Rodney Rothman](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/R/Images/Rodney%20Rothman.jpg)
+* [Rodrigo Andreatto](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/R/Images/Rodrigo%20Andreatto.jpg)
 * [Rodrigo Santoro](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/R/Images/Rodrigo%20Santoro.jpg)
 * [Rodrigo Sorogoyen](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/R/Images/Rodrigo%20Sorogoyen.jpg)
 * [Rodrigo Teixeira](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/R/Images/Rodrigo%20Teixeira.jpg)
