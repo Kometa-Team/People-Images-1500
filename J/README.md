@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - J (1870 Images)
+# Kometa People Images - Original 1000x1500 - J (1871 Images)
 
 * [J'Dvonte](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/J/Images/J%27Dvonte.jpg)
 * [J. A. Bayona](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/J/Images/J.%20A.%20Bayona.jpg)
@@ -363,6 +363,7 @@
 * [Janet Healy](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/J/Images/Janet%20Healy.jpg)
 * [Janet Leigh](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/J/Images/Janet%20Leigh.jpg)
 * [Janet McTeer](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/J/Images/Janet%20McTeer.jpg)
+* [Jang Dong-ju](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/J/Images/Jang%20Dong-ju.jpg)
 * [Jang Dong-yoon](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/J/Images/Jang%20Dong-yoon.jpg)
 * [Jang Hoon](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/J/Images/Jang%20Hoon.jpg)
 * [Jang Hye-jin](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/J/Images/Jang%20Hye-jin.jpg)

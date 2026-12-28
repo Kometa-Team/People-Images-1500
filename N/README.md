@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - N (444 Images)
+# Kometa People Images - Original 1000x1500 - N (445 Images)
 
 * [N. Linguswamy](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/N/Images/N.%20Linguswamy.jpg)
 * [N.T. Rama Rao Jr.](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/N/Images/N.T.%20Rama%20Rao%20Jr..jpg)
@@ -310,6 +310,7 @@
 * [Nicole Wallace](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/N/Images/Nicole%20Wallace.jpg)
 * [Nicoletta Braschi](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/N/Images/Nicoletta%20Braschi.jpg)
 * [Nicolette Robinson](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/N/Images/Nicolette%20Robinson.jpg)
+* [Nicolette Scorsese](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/N/Images/Nicolette%20Scorsese.jpg)
 * [Niecy Nash](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/N/Images/Niecy%20Nash.jpg)
 * [Nieves Navarro](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/N/Images/Nieves%20Navarro.jpg)
 * [Nigel Bruce](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/N/Images/Nigel%20Bruce.jpg)

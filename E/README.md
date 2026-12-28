@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - E (547 Images)
+# Kometa People Images - Original 1000x1500 - E (548 Images)
 
 * [E. G. Daily](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/E/Images/E.%20G.%20Daily.jpg)
 * [E.G. Marshall](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/E/Images/E.G.%20Marshall.jpg)
@@ -206,6 +206,7 @@
 * [Ellen DeGeneres](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/E/Images/Ellen%20DeGeneres.jpg)
 * [Ellen Dubin](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/E/Images/Ellen%20Dubin.jpg)
 * [Ellen Greene](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/E/Images/Ellen%20Greene.jpg)
+* [Ellen Hamilton Latzen](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/E/Images/Ellen%20Hamilton%20Latzen.jpg)
 * [Ellen Hillingsø](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/E/Images/Ellen%20Hillings%C3%B8.jpg)
 * [Ellen Hollman](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/E/Images/Ellen%20Hollman.jpg)
 * [Ellen Pompeo](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/E/Images/Ellen%20Pompeo.jpg)

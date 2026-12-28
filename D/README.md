@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - D (923 Images)
+# Kometa People Images - Original 1000x1500 - D (925 Images)
 
 * [D'Arcy Carden](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/D%27Arcy%20Carden.jpg)
 * [D'Mile](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/D%27Mile.jpg)
@@ -174,6 +174,7 @@
 * [Daniel Radcliffe](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/Daniel%20Radcliffe.jpg)
 * [Daniel Rappaport](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/Daniel%20Rappaport.jpg)
 * [Daniel Richter](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/Daniel%20Richter.jpg)
+* [Daniel Rigby](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/Daniel%20Rigby.jpg)
 * [Daniel Riordan](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/Daniel%20Riordan.jpg)
 * [Daniel Ryan](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/Daniel%20Ryan.jpg)
 * [Daniel Salyers](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/Daniel%20Salyers.jpg)
@@ -484,6 +485,7 @@
 * [David Tennant](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/David%20Tennant.jpg)
 * [David Thewlis](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/David%20Thewlis.jpg)
 * [David Thomas Newman](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/David%20Thomas%20Newman.jpg)
+* [David Threlfall](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/David%20Threlfall.jpg)
 * [David Twohy](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/David%20Twohy.jpg)
 * [David Valdes](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/David%20Valdes.jpg)
 * [David Van Horn](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/D/Images/David%20Van%20Horn.jpg)

@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - B (751 Images)
+# Kometa People Images - Original 1000x1500 - B (752 Images)
 
 * [B.F. Blinn](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/B/Images/B.F.%20Blinn.jpg)
 * [B.J. Penn](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/B/Images/B.J.%20Penn.jpg)
@@ -437,6 +437,7 @@
 * [Bonnie Morgan](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/B/Images/Bonnie%20Morgan.jpg)
 * [Bonnie Poe](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/B/Images/Bonnie%20Poe.jpg)
 * [Bonnie Wright](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/B/Images/Bonnie%20Wright.jpg)
+* [Boots Southerland](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/B/Images/Boots%20Southerland.jpg)
 * [Bora Dağtekin](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/B/Images/Bora%20Da%C4%9Ftekin.jpg)
 * [Borden Chase](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/B/Images/Borden%20Chase.jpg)
 * [Boris Barnet](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/B/Images/Boris%20Barnet.jpg)

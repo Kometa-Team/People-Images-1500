@@ -1,8 +1,9 @@
-# Kometa People Images - Original 1000x1500 - P (601 Images)
+# Kometa People Images - Original 1000x1500 - P (602 Images)
 
 * [P. D. James](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/P/Images/P.%20D.%20James.jpg)
 * [P.H. Moriarty](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/P/Images/P.H.%20Moriarty.jpg)
 * [P.J. Byrne](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/P/Images/P.J.%20Byrne.jpg)
+* [Paapa Essiedu](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/P/Images/Paapa%20Essiedu.jpg)
 * [Pablo Derqui](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/P/Images/Pablo%20Derqui.jpg)
 * [Pablo Escobar](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/P/Images/Pablo%20Escobar.jpg)
 * [Pablo Francisco](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/P/Images/Pablo%20Francisco.jpg)
