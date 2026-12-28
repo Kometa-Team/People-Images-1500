@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - Z (109 Images)
+# Kometa People Images - Original 1000x1500 - Z (110 Images)
 
 * [Zac Efron](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/Z/Images/Zac%20Efron.jpg)
 * [Zach Baylin](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/Z/Images/Zach%20Baylin.jpg)
@@ -105,6 +105,7 @@
 * [Zora Kerova](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/Z/Images/Zora%20Kerova.jpg)
 * [Zosia Mamet](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/Z/Images/Zosia%20Mamet.jpg)
 * [Zoya Akhtar](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/Z/Images/Zoya%20Akhtar.jpg)
+* [Zoya Buryak](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/Z/Images/Zoya%20Buryak.jpg)
 * [Zoë Bell](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/Z/Images/Zo%C3%AB%20Bell.jpg)
 * [Zoë Kravitz](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/Z/Images/Zo%C3%AB%20Kravitz.jpg)
 * [Zoë Robins](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/Z/Images/Zo%C3%AB%20Robins.jpg)

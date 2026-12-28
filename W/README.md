@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - W (278 Images)
+# Kometa People Images - Original 1000x1500 - W (280 Images)
 
 * [W. Bruce Cameron](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/W/Images/W.%20Bruce%20Cameron.jpg)
 * [W. Earl Brown](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/W/Images/W.%20Earl%20Brown.jpg)
@@ -142,6 +142,7 @@
 * [Will Merrick](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/W/Images/Will%20Merrick.jpg)
 * [Will Patton](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/W/Images/Will%20Patton.jpg)
 * [Will Poulter](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/W/Images/Will%20Poulter.jpg)
+* [Will Price](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/W/Images/Will%20Price.jpg)
 * [Will Pullen](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/W/Images/Will%20Pullen.jpg)
 * [Will Ropp](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/W/Images/Will%20Ropp.jpg)
 * [Will Rothhaar](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/W/Images/Will%20Rothhaar.jpg)
@@ -263,6 +264,7 @@
 * [Wood Harris](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/W/Images/Wood%20Harris.jpg)
 * [Woody Allen](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/W/Images/Woody%20Allen.jpg)
 * [Woody Harrelson](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/W/Images/Woody%20Harrelson.jpg)
+* [Woranuch Bhirombhakdi](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/W/Images/Woranuch%20Bhirombhakdi.jpg)
 * [Wu Chia-Hsiang](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/W/Images/Wu%20Chia-Hsiang.jpg)
 * [Wu Jing](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/W/Images/Wu%20Jing.jpg)
 * [Wu Jinyan](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/W/Images/Wu%20Jinyan.jpg)

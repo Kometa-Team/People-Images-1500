@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - L (728 Images)
+# Kometa People Images - Original 1000x1500 - L (729 Images)
 
 * [L. Q. Jones](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/L/Images/L.%20Q.%20Jones.jpg)
 * [L. Scott Caldwell](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/L/Images/L.%20Scott%20Caldwell.jpg)
@@ -608,6 +608,7 @@
 * [Lowell Cunningham](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/L/Images/Lowell%20Cunningham.jpg)
 * [Lowell Dean](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/L/Images/Lowell%20Dean.jpg)
 * [Lowell Ganz](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/L/Images/Lowell%20Ganz.jpg)
+* [Lox Pratt](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/L/Images/Lox%20Pratt.jpg)
 * [Loyiso Gola](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/L/Images/Loyiso%20Gola.jpg)
 * [Loïc Corbery](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/L/Images/Lo%C3%AFc%20Corbery.jpg)
 * [Lu Han](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/L/Images/Lu%20Han.jpg)

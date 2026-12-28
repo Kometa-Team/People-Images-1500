@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - N (443 Images)
+# Kometa People Images - Original 1000x1500 - N (444 Images)
 
 * [N. Linguswamy](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/N/Images/N.%20Linguswamy.jpg)
 * [N.T. Rama Rao Jr.](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/N/Images/N.T.%20Rama%20Rao%20Jr..jpg)
@@ -126,6 +126,7 @@
 * [Nattawat Jirochtikul](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/N/Images/Nattawat%20Jirochtikul.jpg)
 * [Natto Wada](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/N/Images/Natto%20Wada.jpg)
 * [Nava Mau](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/N/Images/Nava%20Mau.jpg)
+* [Naveen Kasturia](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/N/Images/Naveen%20Kasturia.jpg)
 * [Navid Negahban](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/N/Images/Navid%20Negahban.jpg)
 * [Navin Chowdhry](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/N/Images/Navin%20Chowdhry.jpg)
 * [Nawazuddin Siddiqui](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/N/Images/Nawazuddin%20Siddiqui.jpg)

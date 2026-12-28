@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - P (600 Images)
+# Kometa People Images - Original 1000x1500 - P (601 Images)
 
 * [P. D. James](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/P/Images/P.%20D.%20James.jpg)
 * [P.H. Moriarty](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/P/Images/P.H.%20Moriarty.jpg)
@@ -264,6 +264,7 @@
 * [Paul Wernick](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/P/Images/Paul%20Wernick.jpg)
 * [Paul Wesley](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/P/Images/Paul%20Wesley.jpg)
 * [Paul Whitsun-Jones](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/P/Images/Paul%20Whitsun-Jones.jpg)
+* [Paul Williams](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/P/Images/Paul%20Williams.jpg)
 * [Paul Wu](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/P/Images/Paul%20Wu.jpg)
 * [Paula Abdul](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/P/Images/Paula%20Abdul.jpg)
 * [Paula Gallego](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/P/Images/Paula%20Gallego.jpg)

@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - B (750 Images)
+# Kometa People Images - Original 1000x1500 - B (751 Images)
 
 * [B.F. Blinn](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/B/Images/B.F.%20Blinn.jpg)
 * [B.J. Penn](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/B/Images/B.J.%20Penn.jpg)
@@ -117,6 +117,7 @@
 * [Becky Ann Baker](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/B/Images/Becky%20Ann%20Baker.jpg)
 * [Becky Wahlstrom](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/B/Images/Becky%20Wahlstrom.jpg)
 * [Bee Duffell](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/B/Images/Bee%20Duffell.jpg)
+* [Bel Powley](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/B/Images/Bel%20Powley.jpg)
 * [Bela Lugosi](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/B/Images/Bela%20Lugosi.jpg)
 * [Belinda McClory](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/B/Images/Belinda%20McClory.jpg)
 * [Belinda Stewart-Wilson](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/B/Images/Belinda%20Stewart-Wilson.jpg)
