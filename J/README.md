@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - J (1871 Images)
+# Kometa People Images - Original 1000x1500 - J (1872 Images)
 
 * [J'Dvonte](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/J/Images/J%27Dvonte.jpg)
 * [J. A. Bayona](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/J/Images/J.%20A.%20Bayona.jpg)
@@ -991,6 +991,7 @@
 * [Joe Adler](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/J/Images/Joe%20Adler.jpg)
 * [Joe Alaskey](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/J/Images/Joe%20Alaskey.jpg)
 * [Joe Alwyn](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/J/Images/Joe%20Alwyn.jpg)
+* [Joe Anderson](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/J/Images/Joe%20Anderson.jpg)
 * [Joe Anoa'i](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/J/Images/Joe%20Anoa%27i.jpg)
 * [Joe Begos](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/J/Images/Joe%20Begos.jpg)
 * [Joe Berlinger](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/J/Images/Joe%20Berlinger.jpg)

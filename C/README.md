@@ -1,4 +1,4 @@
-# Kometa People Images - Original 1000x1500 - C (968 Images)
+# Kometa People Images - Original 1000x1500 - C (970 Images)
 
 * [C. Robert Cargill](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/C.%20Robert%20Cargill.jpg)
 * [C. S. Forester](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/C.%20S.%20Forester.jpg)
@@ -393,6 +393,7 @@
 * [Chen He](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/Chen%20He.jpg)
 * [Chen Heyi](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/Chen%20Heyi.jpg)
 * [Chen Hsin-I](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/Chen%20Hsin-I.jpg)
+* [Chen Jingke](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/Chen%20Jingke.jpg)
 * [Chen Kaige](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/Chen%20Kaige.jpg)
 * [Chen Kuan-Tai](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/Chen%20Kuan-Tai.jpg)
 * [Chen Kun](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/Chen%20Kun.jpg)
@@ -889,6 +890,7 @@
 * [Corinne Cléry](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/Corinne%20Cl%C3%A9ry.jpg)
 * [Cormac McCarthy](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/Cormac%20McCarthy.jpg)
 * [Cormac Wibberley](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/Cormac%20Wibberley.jpg)
+* [Cornelius Brandreth](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/Cornelius%20Brandreth.jpg)
 * [Cornell John](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/Cornell%20John.jpg)
 * [Cornell Woolrich](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/Cornell%20Woolrich.jpg)
 * [Cornell Young IV](https://raw.githubusercontent.com/Kometa-Team/People-Images-1500/main/C/Images/Cornell%20Young%20IV.jpg)
